@@ -72,6 +72,10 @@ spec:
           - name: "vault_read_all_kv_secrets_policy_name"
             value: "${ARGOCD_ENV_vault_post_config_vault_read_all_kv_secrets_policy_name}"
 
+          - name: "vault_eso_batch_policy"
+            value: >-
+              ${ARGOCD_ENV_vault_post_config_eso_batch_policy}
+
           - name: "vault_kv_secret"
             value: "${ARGOCD_ENV_vault_vault_vault_kv_secret}"
 
