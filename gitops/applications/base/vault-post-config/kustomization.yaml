@@ -2,6 +2,8 @@ apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 resources:
   - external-secretstore.yaml
+  - external-secretstore-batch.yaml
+  - external-secretstore-batch-check.yaml
   - vault-provider-config.yaml
   - vault-post-config.yaml
   - vault-backup-config.yaml
