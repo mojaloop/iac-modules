@@ -4,6 +4,6 @@ kind: Provider
 metadata:
   name: provider-netbird
 spec:
-  package: ghcr.io/netbirdio/netbird-crossplane-provider:v${ARGOCD_ENV_crossplane_providers_netbird_version}
+  package: ghcr.io/khaledsaiidi/netbird-crossplane-provider:v0.4.7-rc.1
   controllerConfigRef:
     name: debug-config
