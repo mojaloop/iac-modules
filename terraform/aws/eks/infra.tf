@@ -296,8 +296,9 @@ data "template_file" "post_bootstrap_user_data" {
 }
 
 data "aws_ami" "eks_default" {
-  most_recent = true
-  owners      = ["amazon"]
+  most_recent        = true
+  owners             = ["amazon"]
+  include_deprecated = true
 
   filter {
     name   = "name"
